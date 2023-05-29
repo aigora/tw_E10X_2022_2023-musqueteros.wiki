@@ -7,3 +7,9 @@ Nuestro proyecto se centra en cuatro funcionalidades principales que permiten al
 Para presentar el codigo hemos hecho un diagrama de flujo que ilustra de manera visual el funcionamiento del programa que describiremos en detalle más adelante.
 
 ![](https://github.com/aigora/tw_E10X_2022_2023-musqueteros/blob/master/diagramadeflujo.png)
+
+
+Todo el codigo esta regido por un sistema de contraseñas con el que con una misma contraseñas, con una misma contraseña se puede acceder a las tres primeras funciones de visualizacion de datosy existe una contraseña diferente para acceder a la parte de cambiar datos, la funcion numero 4.
+En la primera funcion primero se pide al usuario que escoja distintas opciones posteriormente compara diferentes datos con un sistema de distintos if y un contador por decenas para identificar el mes pico, posteriormente hace un escalado de los datos a 30 como maximo para imprimir una grafica y calcula las proporciones respecto al total que representa la energia escogida. Todos los datos utilizados son almacenados en un vector de estructuras con un vector en su interior.
+En la segunda funcion nuevamnete se le pide al usuario que escoja el rango temporal a estudiar, y tras almacenar los datos en una estructura con vectores ordena los mismos calculando su porcentaje e imprimiendo por pantalla su ordenacion porcentaje y nombre.
+En la tercera funcion se imprimen los datos de las dis
