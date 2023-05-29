@@ -22,5 +22,10 @@ En la tercera funcion se imprimen los datos de las distintas energias que elija 
 
 En la cuarta funcion se encuentra en largo menu en el cual te deja elegir si quieres ver o cambiar un dato y este le el fichero y almacena los datos antes de dicha eleccion, si quieres cambiarlo se abre el fichero para añadir texto y se modifica el dato elegido en el switch anterior.
 
+En resumen, nuestra labor se ha enfocado en la presentación, comparación y explicación de datos mediante el uso de tablas, gráficos y estadísticas. Pudiendo ofrecer al usuario una forma completa y sencilla de analizar la información, facilitando tanto la modificación como la comprensión de los datos.
+
+
+
+
 
 
