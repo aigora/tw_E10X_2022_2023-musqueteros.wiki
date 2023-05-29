@@ -12,7 +12,15 @@ Adjuntamos video de ejemplo del funcionamiento del codigo: [video_ejemplo](https
 
 
 
-Todo el codigo esta regido por un sistema de contraseñas con el que con una misma contraseñas, con una misma contraseña se puede acceder a las tres primeras funciones de visualizacion de datosy existe una contraseña diferente para acceder a la parte de cambiar datos, la funcion numero 4.
+Todo el codigo esta regido por un sistema de contraseñas con el que con una misma contraseñas, con una misma contraseña se puede acceder a las tres primeras funciones de visualizacion de datos y existe una contraseña diferente para acceder a la parte de cambiar datos, la funcion numero 4.
+
 En la primera funcion primero se pide al usuario que escoja distintas opciones posteriormente compara diferentes datos con un sistema de distintos if y un contador por decenas para identificar el mes pico, posteriormente hace un escalado de los datos a 30 como maximo para imprimir una grafica y calcula las proporciones respecto al total que representa la energia escogida. Todos los datos utilizados son almacenados en un vector de estructuras con un vector en su interior.
+
 En la segunda funcion nuevamnete se le pide al usuario que escoja el rango temporal a estudiar, y tras almacenar los datos en una estructura con vectores ordena los mismos calculando su porcentaje e imprimiendo por pantalla su ordenacion porcentaje y nombre.
-En la tercera funcion se imprimen los datos de las dis
+
+En la tercera funcion se imprimen los datos de las distintas energias que elija el usuario en forma de columna para poder compararlos entra si ordenados cronologicamente durante el rango temporal de 2 años, estando todos los datos almacenados en vectores.
+
+En la cuarta funcion se encuentra en largo menu en el cual te deja elegir si quieres ver o cambiar un dato y este le el fichero y almacena los datos antes de dicha eleccion, si quieres cambiarlo se abre el fichero para añadir texto y se modifica el dato elegido en el switch anterior.
+
+
+
